@@ -13,8 +13,8 @@ class Calculator:
         return a * b
 
     def divide(self, a: float, b: float) -> float:
-        # Raise ValueError exception if b is 0.
-
+        # Raise ValueError (cannot divide by zero)
+        if b == 0:
+            raise ValueError("cannot divide by zero")
         # Use `/` operator.
         return a / b
-    
